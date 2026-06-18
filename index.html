@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Championship - Videojuego</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="game-title">🏈 FOOTBALL CHAMPIONSHIP 🏈</div>
+        
+        <canvas id="gameCanvas" width="1000" height="600"></canvas>
+        
+        <div class="game-info">
+            <div class="stats">
+                <div class="stat-item">
+                    <span>Jugador:</span>
+                    <strong id="playerName">-</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Vidas:</span>
+                    <strong id="lives">3 ❤️</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Nivel:</span>
+                    <strong id="level">-</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Puntuación:</span>
+                    <strong id="score">0</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Tiempo:</span>
+                    <strong id="timer">0:00</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Oponente:</span>
+                    <strong id="opponentScore">0</strong>
+                </div>
+            </div>
+        </div>
+
+        <div id="dialogBox" class="dialog-box hidden">
+            <div class="dialog-content">
+                <p id="dialogText"></p>
+                <div id="dialogOptions" class="dialog-options"></div>
+            </div>
+        </div>
+
+        <div id="actionMenu" class="action-menu hidden">
+            <div class="menu-title">Elige tu acción:</div>
+            <div id="actionButtons" class="action-buttons"></div>
+        </div>
+
+        <div id="welcomeScreen" class="welcome-screen">
+            <div class="welcome-content">
+                <h1>🏈 FOOTBALL CHAMPIONSHIP 🏈</h1>
+                <h2>Los Frailes - La Leyenda Comienza</h2>
+                <p>Una historia de gloria, desafíos y redemción</p>
+                <button id="welcomeBtn" class="btn-start">INICIA TU AVENTURA</button>
+            </div>
+        </div>
+
+        <div id="nameScreen" class="name-screen hidden">
+            <div class="name-content">
+                <h1>¿Cuál es tu nombre, Quarterback?</h1>
+                <input type="text" id="playerNameInput" placeholder="Ingresa tu nombre..." maxlength="20">
+                <button id="nameConfirmBtn" class="btn-start">COMENZAR AVENTURA</button>
+            </div>
+        </div>
+
+        <div id="gameOverScreen" class="game-over-screen hidden">
+            <div class="game-over-content">
+                <h1 id="gameOverTitle">JUEGO TERMINADO</h1>
+                <p id="gameOverMessage"></p>
+                <p id="finalScore"></p>
+                <p id="finalStats"></p>
+                <button id="restartBtn" class="btn-start">JUGAR DE NUEVO</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
